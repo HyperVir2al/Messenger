@@ -655,10 +655,10 @@ class App:
             return
         if not self.client.connected:
             self.add_system("Нет подключения к серверу. Сообщение не отправлено.")
-            return          # текст остаётся в поле - пользователь его не теряет
+            return        
         if self.client.send(f"{self.client.nick}: {text}"):
             self.append(f"{self.client.nick}: {text}", "own")
-            self.msg_var.set("")        # поле очищается только после успешной отправки
+            self.msg_var.set("")
         self.msg_entry.focus_set()
 
 
