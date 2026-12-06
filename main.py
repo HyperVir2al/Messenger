@@ -655,7 +655,7 @@ class App:
             return
         if not self.client.connected:
             self.add_system("Нет подключения к серверу. Сообщение не отправлено.")
-            return        
+            return
         if self.client.send(f"{self.client.nick}: {text}"):
             self.append(f"{self.client.nick}: {text}", "own")
             self.msg_var.set("")
