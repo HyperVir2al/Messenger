@@ -5,7 +5,7 @@
 ## Запуск
 
 ```bash
-    python messenger.py
+    python main.py
 ```
 ## Команды
 
