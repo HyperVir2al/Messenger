@@ -626,7 +626,7 @@ class App:
             return
         if self.client.connected and self.client.host == "127.0.0.1" \
                 and self.client.port == self.server.port:
-            self.disconnect()           # сначала выходим сами, чтобы не было «потери связи»
+            self.disconnect()
         self.server.stop()
         self.server = None
         self.start_btn.configure(state="normal")
